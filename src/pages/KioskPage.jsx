@@ -8,7 +8,7 @@
  *
  * Styled against the Iterverse design system (see
  * design-system/README.md and assets/iterverse/brand.md in the
- * iterverse_labs repo) — semantic CSS custom properties from tokens.css,
+ * iterverse_sandbox repo) — semantic CSS custom properties from tokens.css,
  * not raw hex values, so a future palette change only touches one place.
  */
 
@@ -33,7 +33,7 @@ const MANAGE_MODE_TIMEOUT_MS = 10000;
 
 // Iterverse Type is dark-only (one shared BTECH-branded identity across
 // the regular typing test and Kiosk — see src/style/theme.js). tokens.css
-// is a vendored, byte-identical copy from iterverse_labs's design-system,
+// is a vendored, byte-identical copy from iterverse_sandbox's design-system,
 // so the dark palette is layered on here instead of edited into it —
 // same values src/style/theme.js's single theme uses.
 const KioskGlobalStyle = createGlobalStyle`

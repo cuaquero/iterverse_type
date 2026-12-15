@@ -19,14 +19,14 @@ It's part of **Iterverse**, BTECH IT's umbrella platform alongside
 [Library](https://github.com/cuaquero/iterverse_library),
 [Reps](https://github.com/cuaquero/iterverse_reps),
 [Hub](https://github.com/cuaquero/iterverse_hub),
-[Sandbox](https://github.com/cuaquero/iterverse_labs),
+[Sandbox](https://github.com/cuaquero/iterverse_sandbox),
 [Simulations](https://github.com/cuaquero/iterverse_simulations),
 [Terminal](https://github.com/cuaquero/iterverse_terminal),
 [Packets](https://github.com/cuaquero/iterverse_packets),
 [Scripts](https://github.com/cuaquero/iterverse_scripts),
 [HelpDesk](https://github.com/cuaquero/iterverse_helpdesk), and
 [Scheduler](https://github.com/cuaquero/iterverse_scheduler). See
-`iterverse_labs`'s `design-system/` for the shared brand tokens and
+`iterverse_sandbox`'s `design-system/` for the shared brand tokens and
 Iterverse mark every product draws from (copied locally into
 `src/assets/iterverse/`, per the family convention of no shared build
 across projects).

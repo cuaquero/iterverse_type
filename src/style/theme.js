@@ -1,6 +1,6 @@
 // Iterverse Type has one visual identity: a dark theme built on BTECH's
 // own brand tokens (see src/assets/iterverse/tokens.css and the
-// iterverse_labs design-system this project draws from) — no theme picker,
+// iterverse_sandbox design-system this project draws from) — no theme picker,
 // shared as-is across the regular typing test and Kiosk mode.
 const defaultTheme = {
   label: "BTECH Dark",
