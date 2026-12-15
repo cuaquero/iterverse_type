@@ -19,7 +19,7 @@ It's part of **Iterverse**, BTECH IT's umbrella platform alongside
 [Library](https://github.com/cuaquero/iterverse_library),
 [Reps](https://github.com/cuaquero/iterverse_reps),
 [Hub](https://github.com/cuaquero/iterverse_hub),
-[Labs](https://github.com/cuaquero/iterverse_labs),
+[Sandbox](https://github.com/cuaquero/iterverse_labs),
 [Simulations](https://github.com/cuaquero/iterverse_simulations),
 [Terminal](https://github.com/cuaquero/iterverse_terminal),
 [Packets](https://github.com/cuaquero/iterverse_packets),
