@@ -118,6 +118,7 @@ const FooterMenu = ({
             )}
           </div>
         </div>
+        <a className="staff-link" href="/admin">Staff sign in</a>
       </div>
 
     </AppBar>
